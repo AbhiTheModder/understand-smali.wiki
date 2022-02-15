@@ -6,6 +6,7 @@
 <p align="center">
 <a href="https://t.me/joinchat/xP-wW-A5mIBmMjY1"><img title="Telegram" src="https://img.shields.io/badge/Telegram-black?style=for-the-badge&logo=Telegram"></a>
 <a href="https://t.me/Mods_byAbhi_demandbot"><img title="Telegram Bot" src="https://img.shields.io/badge/Telegram-bot-black?style=for-the-badge&logo=Telegram_bot"></a>
+
 ### continuing Day 01
 
 _so I left somethings on DAY 01 because I want you to not get forget the things and that's why left in middle so when I start from left part you need to recall previous ones_ 
