@@ -17,7 +17,10 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 
  `.prologue` => method start
 
- `.line 12` => This method is on line 12, likely you can see same like .line 2 or .line 3 or 4 but the meaning is same that the method is at that line in the file/code
+ `.line 12` => This method is on line 12, likely you can see same like .line 2 or .line 3 or 4 but the meaning is same that the method is at that line in the file/code see image below:
+
+![image](https://user-images.githubusercontent.com/85984486/154317164-c1e2a7e3-7593-4bc7-8b87-a766f77745a2.png)
+
 
  `invoke-super` => Invoke the parent function => mean
 
@@ -39,6 +42,7 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
  `invoke-static` => Invoke a static function (Go google it because there are lot resources and useful and I can't add all them here)
 
  ### Conditional jump branch:
+
 **NOTE: There can be anything thing like a,ab,02,0a,0b in places of `**` which is being used in below lines in smali**
 
  "`if-eq vA,vB, :cond. **`" => If vA equals vB then jump to :cond_ **
@@ -108,14 +112,14 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 
  **Text description**: _If the if branch is met, the program will go down and finally return; and if the condition is not met, it will go to the :cond_0 branch, and finally execute goto :goto_0 to go back :goto_0 to return_
 
- ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝；  =====
+ ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝；
 
 **`for` function java code:**
 
        private void forSense(){
              listStr = new ArrayList<String>(COUNT);
           for (int i=0; i<COUNT;i++) {
-              listStr.add("Now it's my turn to play music");
+              listStr.add("Now it's my turn to play music"); //listStr is smae like print function but a listing for more details watch some basic java tut
           }
        }
 
@@ -148,7 +152,11 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 
  ＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝；  =====
  (After reading the following content, you will almost get started after reading through)
+
  # Basic knowledge:
+
+![image](https://user-images.githubusercontent.com/85984486/154316644-5177e447-bc5d-467f-b288-82373734f887.png)
+
 
  ## APK, Dalvik bytecode and smali files
  ———————————————————————————————————————————————————  ———————————————————————————————————————————————————  —————————
@@ -171,6 +179,8 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 **classes.dex** <The file that can be directly executed by Dalvik VM compiled by Java code, which is introduced below>
 **resources.arsc** <an index file for the resources in the res directory, saving the contents of the strings.xml and other files in the original project>
        
+![image](https://user-images.githubusercontent.com/85984486/154316834-a3157dab-3ede-4b52-a7e6-cf33691856be.png)
+
 #### Unimportant note: the difference between asset and res resource directories is:
 
 1. The resource file in the res directory will automatically generate an index file (R.java) when compiling, which is referenced by R.xxx.yyy in the Java code; and the resource file in the asset directory does not need to generate an index, in the Java code  Need to use AssetManager to access;
