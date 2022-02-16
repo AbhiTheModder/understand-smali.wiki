@@ -8,7 +8,7 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 ## And I modifying some if his lines which seems hard to understand by newbies to common language only 😁😁
 ### Written by @Spicey_01 & beautified,assets added & explained some hard words by Abhi
 
-![Screenshot 2022-02-16 154703](https://user-images.githubusercontent.com/85984486/154318619-603f8728-6707-4f8c-bc0f-4cb1acfe00a1.png)
+![image](https://user-images.githubusercontent.com/85984486/154318743-8878c46c-79b9-4bcb-ae09-1240f428a802.png)
 
 ### Some common things in smali:
  `.field` private isFlag:z Define variable
