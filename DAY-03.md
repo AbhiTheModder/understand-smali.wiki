@@ -162,6 +162,9 @@ _**Yesterday I got a question from one off the reader and as told I'll put those
 
  ## APK, Dalvik bytecode and smali files
  ———————————————————————————————————————————————————  ———————————————————————————————————————————————————  —————————
+
+<a href="https://medium.com/androiddevnotes/the-internals-of-android-apk-build-process-article-5b68c385fb20"> The internals of Android APK build process — Article</a>
+
  ### APK file
  **Everyone should know that the APK file is actually a compressed package with MIME as ZIP. We can see the internal file structure by modifying the ZIP suffix. For example, after modifying the suffix, open the Crocodile Naughty APK with RAR and you can see (Google Play download  full version):**
  
