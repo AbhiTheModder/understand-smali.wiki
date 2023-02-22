@@ -8,6 +8,7 @@ As I mentioned I'll be adding the pictures of any queries users ask me to the ne
 Let's take an app : 
 I've taken [Benime Whiteboard Video Maker](https://apkpure.com/benime-whiteboard-video-maker/com.benzveen.doodlify)
 Video and methods credits: <a href="https://t.me/Mr_Craazy">✘𝙰𝚂✘ ༄ᶬʳ᭄✿CʀaazƳ࿐</a>
+You can watch his full video from <a href="https://t.me/ApkEditorPr00/958">here</a>
 
 * When you'll download the app from apkpure or any website you'll see it's in an extensions .apks or .zip or .xapk formats simply these are as a archive or bundle format to make size of output less. To convert them we need to convert it into .apk format for which we use **Antisplit-G2 or SAI**
        
