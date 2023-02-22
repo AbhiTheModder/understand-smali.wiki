@@ -18,7 +18,7 @@ Here used ANtiSplit:(**Click on the image to watch the video**)
 
 </p>
 
-After converting to apk now we are about start our work 😜:
+### After converting to apk now we are about start our work 😜:
 
 * GO to the location with MT Manager where the converted apk format is 
 
@@ -39,23 +39,23 @@ Well don't worry I'm not going to do that:
 3. It's always good to first check the opening actvity of any app during reverse engineering of it for many reasons such as checking what's it is doing on run and sometimes devs leave their important stuffs here also like in-app purchases details which we people needs 😁
 4. So I hope this much is enough reasons for you to understand why **DoodleMainActivity** is being searched.
 
-Now open the first result which you get and just like in the below image click on `goto` it'll lead you guy's to the** DoodleMainActivity**
+* Open the first result which you get and just like in the below image click on `goto` it'll lead you guy's to the** DoodleMainActivity**
 
 <img src="https://user-images.githubusercontent.com/85984486/220589905-9766f8d9-7108-4bb4-bdc1-111a5ae79f72.png" width=350>
 
-## Now First let's know about **static field** in Java:
-I searched on google for its quicker and short understanding and you can see:
+## First let's know about **static field** in Java:
+* I searched on google for its quicker and short understanding and you can see:
 
 ![image](https://user-images.githubusercontent.com/85984486/220591408-431e1274-c2f0-41d9-b412-d0d6291d77c3.png)
 
 ![image](https://user-images.githubusercontent.com/85984486/220590692-f6e81675-2934-40ee-b120-1dc52387ea50.png)
 
-Now from these results one thing is clear that it's being used to store some values 
-Now let's see what we get in the **DoodleMainActivity** class:
+* From these results one thing is clear that it's being used to store some values 
+* Now let's see what we get in the **DoodleMainActivity** class:
 
 ![image](https://user-images.githubusercontent.com/85984486/220592275-442f677f-c3ed-4520-bffd-894fa39d38c9.png)
 
-aha 😜 So there is an static field in this class, that means R:Z is being used to store some value and what does `Z` represents in smali?(ofcourse boolean) so it only can store two values i.e., either true or false
+**aha 😜 So there is an static field in this class, that means R:Z is being used to store some value and what does `Z` represents in smali?(ofcourse boolean) so it only can store two values i.e., either true or false**
 
 > NOTE: It's to be noted that every time you see static fields in classes of app doesn't mean that it's right and you start editing with that and began complaining about **not working but you still followed my method in another app** LoL 🤣. We have to analyze that class to see if the **in-app purchases are related to that field or not**, only then start editing them.
 
@@ -67,6 +67,7 @@ aha 😜 So there is an static field in this class, that means R:Z is being used
 
 ![image](https://user-images.githubusercontent.com/85984486/220595225-c085947e-bbcb-404d-b0a3-60d8fe7f1679.png)
 
+* For more understanding of below lines refer to <a href="https://github.com/AbhiTheModder/understand-smali/wiki/DAY-02">DAY 02</a>
 
 > Now let's understand through line one of `G(Ljava/lang/Boolean;)V` we can understand that first it's creating boolean to register p1 to store bool value in it then through `if-eqz` checking if value of p1 results 0 (false) or 1 (true) and if the value results in 0 then it'll go to :cond_13 i.e., line 237 where you can see then it'll make p1 value 0 and use the field bool R:Z which we see earlier here... from above image we can also see if it's false it'll skip the result and will not excecute the below codes of if-eqz so as to run then we'll move these codes inside the condition as:
 
