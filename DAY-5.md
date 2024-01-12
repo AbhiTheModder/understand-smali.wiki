@@ -4,7 +4,7 @@
 - In day 1 or I guess 2 I remember I talked about them but not in detail, why? Because at that time my motive was to just let you all familiarize with simple structure of codes and put up some confidence it you all
 - Now we're ready to move on, Yay!
 
-**For that I thought about why not take and walkthrough examples :)**
+**For that I thought about why not walkthrough examples :)**
 **NOTE:** _You can skip the building process, no problems if you don't want and just want to start through smali explanation part_
 
 ## AndroidIDE
