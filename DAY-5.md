@@ -34,3 +34,13 @@
   
   ![annotely_image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/5939e0c1-bfb6-45a3-8779-972579cd4ed7)
 
+**First build will take a while to finish things up, so take a break and coffee ☕ :)**
+  - Ok so after build succeeds we're good to go further,
+
+  ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/e186a150-f981-45f9-817d-d7329d80d632)
+
+  - Now don't worry you don't have to code or write anything just click on "run button" and do `assemblerelease`
+  
+| Run | Search | Confirm & Run |
+|--------|--------|--------|
+| ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/8d7fcd54-e987-432d-bf81-c5093b3a60e7) |
