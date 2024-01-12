@@ -1,0 +1,33 @@
+### REGISTERS
+
+**Let's talk about registers in more detail today**
+- In day 1 or I guess 2 I remember I talked about them but not in detail, why? Because at that time my motive was to just let you all familiarize with simple structure of codes and put up some confidence it you all
+- Now we're ready to move on, Yay!
+
+**For that I thought about why not take and walkthrough examples :)**
+**NOTE:** _You can skip the building process, no problems if you don't want and just want to start through smali explanation part_
+
+## AndroidIDE
+- Let's first create our small example app on.
+- I'm using this IDE because it's quite new with latest updates and many new features with feel like Android Studio :)
+- First, Download it [here](https://github.com/AndroidIDEOfficial/AndroidIDE/releases)
+- after downloading the apk a/c to your device arch cpu install it
+- Now it'll be available at your home screen or inside App Drawer if you've disabled home screen shortcut for new apps
+
+<img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/4a3d04ff-8de8-4603-86ef-8c9405867842" />
+
+- Now open it and let's get to installation:
+
+| Splash | Stats | Grant Perms | Choose SDK | Wait for finish | We're done |
+|--------|---------|---------|---------|---------|---------|
+| <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/05830288-04e2-4a84-a637-f956504ef336" /> | <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/201050e6-5e61-4ec0-a980-6eae3ac4a252" /> | <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/5e89abdf-75bf-4aa6-b7a9-01e5a6b3b906" /> | <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/8f465b4e-31e4-4b04-8d1b-3af78a555ee1" /> | <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/3d425baf-42f1-4edf-a953-624eed820be4" /> | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/0f489ef8-b71a-4561-8d78-7605718cf88f) |
+
+- **Now let's start building an example app:**
+  - Click on the " + Create Project "
+
+![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/5f2716cc-7ccc-48a4-ba30-42748617c5d1)
+  - **Choose empty project:**
+
+  ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/08cfd360-d666-461b-b7af-d20633e6932e)
+
+  - Create our project
