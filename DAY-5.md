@@ -31,3 +31,6 @@
   ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/08cfd360-d666-461b-b7af-d20633e6932e)
 
   - Create our project
+  
+  ![annotely_image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/5939e0c1-bfb6-45a3-8779-972579cd4ed7)
+
