@@ -1,4 +1,7 @@
 ### REGISTERS
+**In Smali, registers are used to store any type of data, except for double and long values, where each one requires two registers for 64 bits. There are two types of registers: `local` and `param(eter)` registers**
+***
+
 
 **Let's talk about registers in more detail today**
 - In day 1 or I guess 2 I remember I talked about them but not in detail, why? Because at that time my motive was to just let you all familiarize with simple structure of codes and put up some confidence it you all
@@ -11,7 +14,7 @@
 - Let's first create our small example app on.
 - I'm using this IDE because it's quite new with latest updates and many new features with feel like Android Studio :)
 - First, Download it [here](https://github.com/AndroidIDEOfficial/AndroidIDE/releases)
-- after downloading the apk a/c to your device arch cpu install it
+- after downloading the APK a/c to your device, arch CPU install it
 - Now it'll be available at your home screen or inside App Drawer if you've disabled home screen shortcut for new apps
 
 <img src="https://github.com/AbhiTheModder/understand-smali/assets/85984486/4a3d04ff-8de8-4603-86ef-8c9405867842" />
@@ -52,3 +55,21 @@
 | Unsigned Apk | Function | Choose | Sign |
 |-----------|-----------|-----------|-----------|
 ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/dfa7075c-ea96-4333-b382-5d3c130c3e21) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/d827866f-85a0-4121-8718-27d15cbe1aa3) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/46d5e618-854d-4b81-a9d8-1006d37139e9) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/9f0ea843-630e-4f5b-97ce-363ace6f7779) |
+
+## The Real Game starts here
+
+Basically, there are two types of registers.
+First `local`, Secondly `Param(eter)` registers
+
+* **Local registers** [Denoted with `v` as prefix][Static]
+
+Local registers are used to store local variables within a method. They are numbered from 0 to vN, where N is the number of local variables in the method. Local registers are accessible only within the method in which they are defined.
+
+* **Parameter registers** [Denoted with `p` as prefix][Non-Static]
+
+Parameter registers are used to store the arguments passed to a method. They are numbered from p0 to pN, where N is the number of arguments passed to the method. Parameter registers are accessible only within the method in which they are defined.
+
+
+
+**Let's go to our main package name class activity**, i.e, `Lcom/example/myapplication/MainActivity;`
+
