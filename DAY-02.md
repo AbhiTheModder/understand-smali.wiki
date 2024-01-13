@@ -9,9 +9,9 @@
 
 ### continuing Day 01
 
-_so I left somethings on DAY 01 because I want you to not get forget the things and that's why left in middle so when I start from left part you need to recall previous ones_ 
+_So I left somethings on DAY 01 because I want you to not get forget the things and that's why left in middle so when I start from left part you need to recall previous ones_ 
 
-# NOTE: I inform you firstly I'll talk about smali and let you know smali only for the things what it does kindly refer to a Java tutorial on internet.
+# NOTE: I inform you first hand that I'll talk about smali and will let you know smali only for the things what it does kindly refer to a Java tutorial on internet.
 
 ## So yesterday we left on what is )v there?
     - To understand it first see the image below:
@@ -20,13 +20,13 @@ _so I left somethings on DAY 01 because I want you to not get forget the things 
 source: jesusfreke/baksmali
 
   - as you can see in the image **V** means void but we want know what does this void does 
-_It denotes that a method does not have a return type._ **But this is also a point to note that a constructor method can never have a return type, but it does not have the void keyword in its declaration** So don't think that constructor will also have )V at end even when it can't have return types. For more info you should consider learning Java not smali because you're not going to write programs just remember that void used only to denote that the method have no return types
+_It denotes that a method does not have a return type._ **But this is also a point to note that a constructor method can never have a return type, but it does not have the void keyword in its declaration** So don't think that constructor will also have )V at end even when it can't have return types. For more info you should consider learning Java not smali because you're not going to write programs just remember that void used only to denote that the method have no return types. And so whereever you'll see a void method notice that before `.end method` there's always `return-void` to return with.
   - In smali it's denoted by **V** and in java you've to write **void**
-  - Thatt's why in DAY 01 example java code declares **void** as a word but in smali it became just a single word **V**
+  - That's why in DAY 01 example java code declares **void** as a word but in smali it became just a single word **V**
 
   - **Now VOID are of two types one is _void type_ and another is _void keyword_
   - The first line which I talked about is _void keyword_ 
-  - The _void type does the work like an end method as we say that method is codes starting parent and .end method is it's ending he same way voi type represent the void return type as a class and contain a Class<Void> public value which you've seen.
+  - The _void type does the work like an end method as we say that method is codes starting parent and .end method is it's ending he same way void type represent the void return type as a class and contain a Class<Void> public value which you've seen.
   - Therefore, the only value we can assign to a Void variable is null
 
       ![image](https://user-images.githubusercontent.com/85984486/154001045-aaf56369-fc0f-4157-a18f-3991e90ddc85.png) 
@@ -35,7 +35,7 @@ _It denotes that a method does not have a return type._ **But this is also a poi
 ## So, What is return?
    - In Java, return is a reserved keyword i.e., we can’t use it as an identifier. It is used to exit from a method, with or without a value.
    - So this means the code returns the value which return keyword returns
-   - So from now you'll have to remember that whenever changing Booleans in methods where there is less checks you should consider editing 0x1 to those parameters who are returning 
+   - So from now on you'll have to remember that whenever changing Booleans in methods where there is less checks you should consider editing 0x1 to those parameters which are being returned 
    - for example, let's see DAY 01 example:
 
     .class public LHelloWorld;
@@ -66,7 +66,7 @@ _It denotes that a method does not have a return type._ **But this is also a poi
    * Its alternative is _.locals_ which specifies the **non-parameters** in the code
    * Now go and read <a href="https://github.com/JesusFreke/smali/wiki/Registers"> This wiki</a> two-three-four as many times until you not understand it if still cant able then message at <a href="https://t.me/ReverseEngineerin0">Telegram group</a> I'll see where you're facing the issue then I'll reply you and next day I'll mention that in wiki so other's not face same issue😀
 
-# Now every basic I've told every basic thing for further understanding you should consider reading the smali grammar table don't learn the table each time you modify the app for understanding read the table by every time reding you'll yourself don't worry so much take small steps you'll find table below😊😊
+# Now I've told every basic thing, for further understanding you should consider reading the smali grammar table don't learn the table each time you modify the app for understanding read the table by every time reding you'll yourself don't worry so much take small steps you'll find table below😊😊
 [Smali - Table Of Java Opcode's.pdf](https://github.com/AbhiTheModder/understand-smali/files/8066835/Smali.-.Table.Of.Java.Opcode.s.pdf)
 
 **Now let's take a simple app to understand editing procedure**
