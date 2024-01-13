@@ -43,4 +43,12 @@
   
 | Run | Search | Confirm & Run |
 |--------|--------|--------|
-| ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/8d7fcd54-e987-432d-bf81-c5093b3a60e7) |
+| ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/8d7fcd54-e987-432d-bf81-c5093b3a60e7) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/675a49ab-b85e-456f-b38a-231724fbb71c) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/9378d8d7-2025-4e4e-94c4-715c2b040082) |
+
+  - After you see "BUILD SUCCESSFUL" close the app and let's head to our All-time fav. MT Manager. 
+  - If you followed the build process just as I instructed, then the output build release will be placed at `/storage/emulated/0/AndroidIDEProjects/My Application/app/build/outputs/apk/release/`
+  - Ofcource it'll be unsigned so we have to sign first:
+
+| Unsigned Apk | Function | Choose | Sign |
+|-----------|-----------|-----------|-----------|
+![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/dfa7075c-ea96-4333-b382-5d3c130c3e21) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/d827866f-85a0-4121-8718-27d15cbe1aa3) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/46d5e618-854d-4b81-a9d8-1006d37139e9) | ![image](https://github.com/AbhiTheModder/understand-smali/assets/85984486/9f0ea843-630e-4f5b-97ce-363ace6f7779) |
