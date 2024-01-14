@@ -34,7 +34,7 @@ Parameter registers are used to store the arguments passed to a method. They are
 
 `TL;DR - I'll talk about methods, those other things also but for now focusing on registers`
 
-## `.registers xx``
+## `.registers xx`
 **Hey,** Yes I'm talking to you, did you see that line `.regsters 1`. **Did you?**
 Oh, yes of course you would've 😆, So that's what _defines how many registers are going to be used inside a method_
 YOU: So, does it mean if we use an extra register like v0,v2,v1 etc. it'll not work ?
