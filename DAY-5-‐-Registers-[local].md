@@ -67,7 +67,7 @@ ME: did you get it now, did you see how MT increased the `registers` count from 
 YOU: (ME: I'll wait your comments about this if you understood or not)
 
 **Extra INFO:**
-- sometimes you'll encounter `.locals xx`` like line also instead of `.registers xx`` (xx used for any number). Well, not much of big issue `.locals` are used to define how many **local numbers**(again v0, v1, v2, ... vN) of registers used by methods, and they're **statically** known.
+- sometimes you'll encounter `.locals xx` like line also instead of `.registers xx` (xx used for any number). Well, not much of big issue `.locals` are used to define how many **local numbers**(again v0, v1, v2, ... vN) of registers used by methods, and they're **statically** known.
 - Also note that when there is `.locals` defined it means an extra number for parameter registers about whch we'll talk next day. So it'll be like this
 if code has `.locals 1` it'll mean that there should/will be _2 local registers_ and _1 param(eters) registers_ will be allowed in that method.
 
