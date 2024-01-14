@@ -8,7 +8,7 @@
 - Now we're ready to move on, Yay!
 
 **For that I thought about why not walkthrough examples :)**
-**NOTE:** _You can refer to the building process here for knowing how to download, install, build apk in AndroidIDE from which I've generated apk for the explanations, no problems if you don't want and just want to start through smali explanation part_
+**NOTE:** _You can refer to the building process [here](https://github.com/AbhiTheModder/understand-smali/blob/main/AndroidIDE.md) for knowing how to download, install, build apk in AndroidIDE from which I've generated apk for the explanations, no problems if you don't want and just want to start through smali explanation part_
 
 ### SO Let's start
 Basically, there are two types of registers.
@@ -21,7 +21,6 @@ Local registers are used to store local variables within a method. They are numb
 * **Parameter registers** [Denoted with `p` as prefix][Non-Static]
 
 Parameter registers are used to store the arguments passed to a method. They are numbered from p0 to pN, where N is the number of arguments passed to the method. Parameter registers are accessible only within the method in which they are defined.
-
 
 
 **Let's go to our main package name class activity**, i.e, `Lcom/example/myapplication/MainActivity;`
