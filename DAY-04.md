@@ -13,11 +13,13 @@ You can watch his full video from <a href="https://t.me/ApkEditorPr00/958">here<
 * When you'll download the app from apkpure or any website you'll see it's in an extensions .apks or .zip or .xapk formats simply these are as a archive or bundle format to make size of output less. To convert them we need to convert it into .apk format for which we use **Antisplit-G2 or SAI**
        
 Here used ANtiSplit:(**Click on the image to watch the video**)
-<p align="center"
 
-[![Watch the video](https://user-images.githubusercontent.com/85984486/220583032-0e53cc62-10da-45ac-abc7-e4876bdcef2f.png)](https://user-images.githubusercontent.com/85984486/220582158-450e51f9-1523-4232-b243-5270bd3eec35.mp4)
+<details>
+    <summary><b>Expand To watch the video</b></summary>
 
-</p>
+  [![Watch the video](https://user-images.githubusercontent.com/85984486/220583032-0e53cc62-10da-45ac-abc7-e4876bdcef2f.png)](https://user-images.githubusercontent.com/85984486/220582158-450e51f9-1523-4232-b243-5270bd3eec35.mp4)
+</details>
+
 
 ### After converting to apk now we are about start our work 😜:
 
