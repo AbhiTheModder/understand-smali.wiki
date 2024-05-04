@@ -7,13 +7,11 @@
 <a href="https://t.me/joinchat/xP-wW-A5mIBmMjY1"><img title="Telegram" src="https://img.shields.io/badge/Telegram-black?style=for-the-badge&logo=Telegram"></a>
 
 # understand-smali
-This repo is for the starters in reverse engineering who keeps wondering about everything inside smali.
+This repo is an approach for the starters in reverse engineering who keeps wondering about everything inside smali.
 
 <a href="https://telegra.ph/Introduction-to-Smali-06-29"> OUR LOVELY RESPECTED Prof. euzada has also written a brief introduction to smali</a> 
 
 <a href="https://github.com/AbhiTheModder/understand-smali/blob/main/Introduction%20to%20smali%20by%20euzada%20part%202.md"> Introduction to smali part 2 by Prof. euzada</a>
-
-#### It's my promise after reading this fully you're never going to face any problems in reverse engineering
 
 # Why this repo?
 The starter's always keeps wondering and asking older reverser's about how to recognize right place in smali, how to dig, where to change blah blah and when no-one replies/respond to you = "It hurts very much deep inside" and this is what I faced, so I don't want anyone more to face same and that's the reason also why I reply to every people and help everyone without anything in demand (I know I did some my hails 😜) but we have to remember that too is older reverser's have their real life too
