@@ -26,25 +26,7 @@ Save the changes, compile your dex file, when you run your app you'll see the mo
 
 Comparisons in smali are a bit more complex than in Java, but they follow a similar pattern. Let's take a look at an example:
 
-```java
-const/4 v0, 0x1
-
-if-eqz v0, :label_end
-
-const/4 v1, 0x2
-
-if-eq v0, v1, :label_true
-
-const/4 v2, 0x0
-
-goto :label_end
-
-:label_true
-if-nez v0, :label_end
-const/4 v2, 0x1
-
-:label_end         # further code ...
-```
+![alt text](image-2.png)
 
 In this example, we have **three** comparisons:  
 1\. **`if-eqz`** checks if **`v0`** is equal to zero. If it is, the program jumps to the **`:label_end`** section.  
@@ -64,28 +46,16 @@ Now if you look carefully the above code seems to be checking if **`v0`** is equ
 
 Modifying a method in a smali file involves understanding the method's structure and making the necessary changes. Let's take a look at an example:
 
-```smali
-.method public static getVersion()Ljava/lang/String;
-  .locals 1
-  const-string v0, "1.0.0"
-  return-object v0
-.end method
-```
+![alt text](image-3.png)
 
 In the above code snippet, we have a method called **`getVersion`** that returns a string(Remember our previous days talk(s), through `Ljava/lang/String` we made it clear this method will accept strings inside it even if there were happen to be no code inside `getVersion` method, you can deduce and make your changes using these little informations) representing the version of the app.
 
 Now suppose you have an app which relies on checks for version updates through this method and a version with `2.0.0` just came out, however there are certain function(s) which the developer removed from newer version, which you always used so you choose to stick to your `1.0.0` version, in that case because of the check, the app started prompting you for updates.  
 Now you don't want that to happen right?
 
-As talked earlier in **[Example 2: Modifying a String](#example-1)** section, we can change the version string to a different value:
+As talked earlier in **[Example 2: Modifying a String](https://github.com/AbhiTheModder/understand-smali/wiki/DAY-5-%E2%80%90--Examples#example-1-modifying-a-string)** section, we can change the version string to a different value:
 
-```smali
-.method public static getVersion()Ljava/lang/String;
-    .locals 1
-    const-string v0, "2.0.0"
-    return-object v0
-.end method
-```
+![alt text](image-4.png)
 
 Save the changes, compile your dex file, and you can now use your app with 2.0.0 version without being prompted for updates.
 
@@ -101,13 +71,7 @@ Adding a new method to a smali file involves defining the method's structure and
 
 Here's how the code for the new method will look like:
 
-```smali
-.method public static getGreeting()Ljava/lang/String;
-    .registers 1
-    const-string v0, "Hello, World!"
-    return-object v0
-.end method
-```
+![alt text](image-5.png)
 
 In the above code snippet, we've defined a new method called **`getGreeting`** that returns a string greeting. To use this method:
 
