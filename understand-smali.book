@@ -1,0 +1,28 @@
+author: Abhi
+title: Understand Smali
+lang: en
+
+## Output formats
+
+# Uncomment and fill to generate files
+# output.html: some_file.html
+# output.epub: some_file.epub
+# output.pdf: some_file.pdf
+
+# Or uncomment the following to generate PDF, HTML and EPUB files based on this file's name
+output: [pdf, epub]
+
+# Uncomment and fill to set cover image (for EPUB)
+cover: understand_smali.png
+
+## List of chapters
+! Disclaimer.md
+@ Smali vs Java
++ Day-1-‐-Smali-vs-Java.md
+@ Basics
++ Day-2-‐-Basics.md
+@ Registers
++ Day-3-‐-Registers-[local].md
++ Day-4-‐-Registers-[param].md
+@ Examples
++ DAY-5-‐--Examples.md
