@@ -8,7 +8,7 @@ Modifying a string in a smali file is very easy.
 
 Find the line that contains the string you want to modify. It might look something like this:
 
-```java
+```smali
 const-string v0, "Original Title"
 ```
 
@@ -16,7 +16,7 @@ In the above code snippet, "Original Title" is the string we want to modify, and
 
 To modify this string, simply replace "Original Title" with your desired title, let's say "New Title":
 
-```java
+```smali
 const-string v0, "New Title"
 ```
 

@@ -55,7 +55,7 @@ Now, without further ado, whichever tool you've used doesn't matter what our goa
 I'll be assuming you're familiar with how to search for strings at least.
 So, after search we see that it's result leads to the class `MainActivity$1` and the method `onClick`:
 
-```java
+```smali
 .method public onClick(Landroid/view/View;)V
   .registers 5
 
@@ -168,7 +168,7 @@ Well, if you look at the `if-eq` instruction just above few lines of the code, y
 
 The main piece of code:
 
-```java
+```smali
   new-instance p1, Lcom/entebra/crackme0x01/FlagGuard;
 
   invoke-direct {p1}, Lcom/entebra/crackme0x01/FlagGuard;-><init>()V
@@ -196,7 +196,7 @@ Now that If you're done with understanding `new-instance` let's move on to the n
 
 Let’s break down the remaining lines of the Smali code:
 
-```java
+```smali
 iget-object v0, p0, Lcom/entebra/crackme0x01/MainActivity$1;->val$edtTxt:Landroid/widget/EditText;
 ```
 
@@ -210,7 +210,7 @@ So, The box where we enter the password is stored in `v0` register.
 
 Next:
 
-```java
+```smali
 invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 move-result-object v0
 ```
@@ -225,7 +225,7 @@ Then, the text from the `EditText` is stored in `v0` register.
 
 The text is then converted to a string:
 
-```java
+```smali
 invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 move-result-object v0
 ```
@@ -240,7 +240,7 @@ String textString = text.toString();
 
 Finally, this line passes the string from the `EditText` to the `getFlag()` method of `FlagGuard`:
 
-```java
+```smali
 invoke-virtual {p1, v0}, Lcom/entebra/crackme0x01/FlagGuard;->getFlag(Ljava/lang/String;)Ljava/lang/String;
 move-result-object p1
 ```
@@ -261,7 +261,7 @@ Well, we can't just look at the code and see what the password is. We need to an
 
 `getFlag()` method is defined in `FlagGuard` class. Let's open it up and see what's happening there.
 
-```java
+```smali
 .method public getFlag(Ljava/lang/String;)Ljava/lang/String;
   .locals 1
 
@@ -302,7 +302,7 @@ We'll look at `unscramble()` method later, let's first analyze `getData()` metho
 
 If we check the whole `Data` class:
 
-```java
+```smali
 .class public Lcom/entebra/crackme0x01/Data;
 .super Ljava/lang/Object;
 .source "Data.java"
@@ -351,7 +351,7 @@ and wohooo🥳, we got the flag.
 
 It's good 🤩 that we got the flag, but it's always good to know how it's being unscrambled. Let's check the `unscramble()` method.
 
-```java
+```smali
 .method private unscramble()Ljava/lang/String;
   .locals 9
 
@@ -520,7 +520,7 @@ Wait, before that did you see those code lines with `Landroid/util/Log;->e(Ljava
 
 Aha, if you look at the decompiled code, you can see that it's doing some weird stuff with the alphabet. It's shifting the letters by the index of the input character, wrapping around the end of the alphabet, and appending the result to a string.
 
-```java
+```smali
 new-instance v0, Ljava/lang/StringBuilder;
 invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 ```
@@ -533,7 +533,7 @@ StringBuilder sb = new StringBuilder();
 
 So, The method first starts by creating an instance of `StringBuilder` class object, which will be used to build the final unscrambled string. Again if you want to know about `new-instance` you can refer to [new-instance](https://smali.pages.dev/new-instance).
 
-```java
+```smali
 const-wide v1, 0x4094e40000000000L  # 1337.0
 invoke-static {v1, v2}, Ljava/lang/String;->valueOf(D)Ljava/lang/String;
 move-result-object v1
@@ -549,13 +549,13 @@ String str = String.valueOf(1337.0);
 
 It's converting `1337.0` into the string `"1337"`
 
-```java
+```smali
 const-string v2, "\\."
 invoke-virtual {v1, v2}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
 move-result-object v1
 ```
 
-In Java, this is:
+In Java:
 
 ```java
 String[] parts = str.split("\\.");
@@ -563,7 +563,7 @@ String[] parts = str.split("\\.");
 
 The method splits the string `"1337.0"` on the `.` character. This results in the array `["1337", "0"]`.
 
-```java
+```smali
 aget-object v1, v1, v2
 invoke-static {v1}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 move-result-object v1
@@ -579,7 +579,7 @@ int num = Integer.valueOf(parts[0]);
 
 So, `v1` now holds the integer value `1337`. This number is key to unscrambling the characters.
 
-```java
+```smali
 const-string v3, "qw4r_q0c_nc4nvx3_0i01_srq82q8mx"
 invoke-virtual {v3}, Ljava/lang/String;->toCharArray()[C
 move-result-object v3
@@ -595,13 +595,13 @@ char[] scrambled = "qw4r_q0c_nc4nvx3_0i01_srq82q8mx".toCharArray();
 
 The method is now preparing to loop through each character and unscramble it.
 
-```java
+```smali
 :goto_0
 if-ge v2, v4, :cond_2
 aget-char v5, v3, v2
 ```
 
-In Java, this is like:
+In Java:
 
 ```java
 for (int i = 0; i < scrambled.length; i++) {
@@ -611,7 +611,7 @@ for (int i = 0; i < scrambled.length; i++) {
 
 The loop goes through each character in the scrambled string, storing the current character in `v5`.
 
-```java
+```smali
 invoke-static {v5}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 move-result-object v7
 invoke-static {v6, v7}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
@@ -627,7 +627,7 @@ Log.e("Char: ", String.valueOf(c));
 
 Skip, skip....
 
-```java
+```smali
 const-string v6, "abcdefghijklmnopqrstuvwxyz"
 invoke-virtual {v6, v5}, Ljava/lang/String;->indexOf(I)I
 move-result v6
@@ -641,7 +641,7 @@ int index = "abcdefghijklmnopqrstuvwxyz".indexOf(c);
 
 If the character is found in the alphabet (i.e., `index >= 0`, using `if-gez` instrunction ), the method adjusts its position based on the value `1337`:
 
-```java
+```smali
 sub-int/2addr v6, v1
 rem-int/2addr v6, v5
 ```
@@ -659,7 +659,7 @@ if (newIndex < 0) {
 
 Finally, the unscrambled character is appended to the `StringBuilder`:
 
-```java
+```smali
 invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 ```
 

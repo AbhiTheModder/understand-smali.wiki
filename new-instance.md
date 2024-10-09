@@ -5,7 +5,7 @@
 When reverse-engineering Android APKs, you're bound to encounter **Smali bytecode**. One common Smali instruction is `new-instance`.
 Most of the time when working on Android RE APKs, often you will see lines like this:
 
-```java
+```smali
 new-instance p1, Lcom/example/MyInstance;
 ```
 
@@ -43,7 +43,7 @@ After creating the object, we need to call its **constructor** to initialize it.
 1. **Create the instance**: Which we have already done with `new-instance`.
 2. **Call the constructor**.
 
-```java
+```smali
 invoke-direct {p1}, Lcom/entebra/crackme0x01/FlagGuard;-><init>()V
 ```
 
