@@ -33,7 +33,7 @@ In this example, we have **three** comparisons:
 2\. **`if-eq`** checks if **`v0`** is equal to **`v1`**. If they are equal, the program jumps to the **`:label_true`** section.  
 3\. **`if-nez`** checks if **`v0`** is not equal to zero. If it is not, the program jumps to the **`:label_end`** section.
 
-Although there are many more conditionals in smali, these are the most common comparison instructions in smali, which you'll stumble upon while modifying smali files most of time. For other types of comparisons, you can refer to the [opcodes-table](https://github.com/AbhiTheModder/understand-smali/blob/main/smali-opcodes/Smali%20-%20Table%20Of%20Java%20Opcode's.pdf).
+Although there are many more conditionals in smali, these are the most common comparison instructions in smali, which you'll stumble upon while modifying smali files most of the time. For other types of comparisons, you can refer to the [opcodes-table](https://github.com/AbhiTheModder/understand-smali/blob/main/smali-opcodes/Smali%20-%20Table%20Of%20Java%20Opcode's.pdf).
 
 Now onto our previous conversion, To modify this comparison, you would need to change the values being compared or the actions taken based on the comparison result.
 
@@ -48,9 +48,9 @@ Modifying a method in a smali file involves understanding the method's structure
 
 ![alt text](images/image-3.png)
 
-In the above code snippet, we have a method called **`getVersion`** that returns a string(Remember our previous days talk(s), through `Ljava/lang/String` we made it clear this method will accept strings inside it even if there were happen to be no code inside `getVersion` method, you can deduce and make your changes using these little informations) representing the version of the app.
+In the above code snippet, we have a method called **`getVersion`** that returns a string(Remember our previous days talk(s), through `Ljava/lang/String` we made it clear this method will accept strings inside it even if there happen to be no code inside `getVersion` method, you can deduce and make your changes using this little information) representing the version of the app.
 
-Now suppose you have an app which relies on checks for version updates through this method and a version with `2.0.0` just came out, however there are certain function(s) which the developer removed from newer version, which you always used so you choose to stick to your `1.0.0` version, in that case because of the check, the app started prompting you for updates.  
+Now suppose you have an app which relies on checks for version updates through this method and a version with `2.0.0` just came out, however there are certain function(s) which the developer removed from newer version, which you always used, so you choose to stick to your `1.0.0` version, in that case because of the check, the app started prompting you for updates.
 Now you don't want that to happen right?
 
 As talked earlier in **[Example 2: Modifying a String](https://github.com/AbhiTheModder/understand-smali/wiki/DAY-5-%E2%80%90--Examples#example-1-modifying-a-string)** section, we can change the version string to a different value:
@@ -87,7 +87,7 @@ Now because our method is static will use `invoke-static` instruction to call it
 - Finally, you can use the **`move-result-object`** instruction to store the returned string value in a register.
 
 **Note:**  
-\* The `reg*` is a placeholder for the register that can be any register which is availabe in the method.  
+\* The `reg*` is a placeholder for the register that can be any register which is available in the method.  
 \* The `move-result-object` instruction is used to move the result of a method call to a register.
 
 ## Caution and Best Practices
@@ -96,7 +96,7 @@ Remember to save your changes and compile your dex file(s) before running your a
 
 Keep in mind that modifying smali code can have unintended consequences, so it's important to understand what you're doing and to test your changes thoroughly.
 
-Also, always make a backup of your original smali files before making any modifications, so you can easily revert your changes if necessary. Though if you're MT Manager user it automatically creates a new file with `.bak` extension so you don't have to worry about it.  
+Also, always make a backup of your original smali files before making any modifications, so you can easily revert your changes if necessary. Though if you're MT Manager user it automatically creates a new file with `.bak` extension, so you don't have to worry about it.  
 But if you're using any other tool then you have to do it manually, also MT only creates backup file of your previous state of modification, so if you want to keep a backup of your original file then you have to do it manually.
 
 Finally, always follow the best practices for modding and respect the intellectual property of the original app developers.

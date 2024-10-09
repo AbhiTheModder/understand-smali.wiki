@@ -2,7 +2,7 @@
 
 #### The First Question which may come to your mind is:
 
-- If the Apps are made in Java then what is this smali and why is it important ?
+- If the Apps are made in Java then what is this smali, and why is it important ?
 
 #### Well The answer to is quite simple:
 
@@ -11,7 +11,7 @@
 - While we can learn how computers operate, it is impractical to expect computers to learn our number system.
 - Similarly, when we use Java to develop Android applications, the Android system needs to convert the Java code into a format it can understand, known as Smali. This conversion ensures that the Android system can interpret and execute the Java code properly.
 
-Smali is important because it allows developers,reverse engineers and malware analysts to:
+Smali is important because it allows developers, reverse engineers and malware analysts to:
 
 - Reverse engineer Android applications
 - Modify Android applications
@@ -67,20 +67,20 @@ The next line in smali: `[Ljava.lang.Object;` is the name for `Object[].class` a
 
 declares that the current class extends the Java class `Object`.
 
-When you create a new class in Java, it automatically **extends** the Java class `Object`. This means that your new class inherits all of the methods and variables that are defined in the `Object` class.
+When you create a new class in Java, it automatically **extends** the Java class `Object`. This means that your new class inherits all the methods and variables that are defined in the `Object` class.
 
 A simple way to understand this concept is a family tree. In a family tree, everyone is related to each other. Similarly, in Java, all classes are related to the `Object` class.
 
-For example, let's say you have a class called `Car`. The `Car` class inherits all of the methods and variables that are defined in the `Object` class. This means that you can use methods like `toString()`, `equals()`, and `hashCode()` on any `Car` object.
+For example, let's say you have a class called `Car`. The `Car` class inherits all the methods and variables that are defined in the `Object` class. This means that you can use methods like `toString()`, `equals()`, and `hashCode()` on any `Car` object.
 
 Another way to think about it is that the `Object` class is the **parent class** of all other classes in Java. When you create a new class, you are essentially saying that your new class is a **child** of the `Object` class.
 
 - **Parent Class:** `Vehicle`
 - **Child Class:** `Car`
 
-The `Car` class inherits all of the properties and methods of the `Vehicle` class. This means that a `Car` object has all of the same properties and methods as a `Vehicle` object, such as `make`, `model`, and `year`.
+The `Car` class inherits all the properties and methods of the `Vehicle` class. This means that a `Car` object has all the same properties and methods as a `Vehicle` object, such as `make`, `model`, and `year`.
 
-In the same way, all Java classes extend the `Object` class, which means that they inherit all of the properties and methods of the `Object` class.
+In the same way, all Java classes extend the `Object` class, which means that they inherit all the properties and methods of the `Object` class.
 
 - **Line 4:** `.method public static main([Ljava/lang/String;)V`
 
@@ -88,11 +88,11 @@ declares a public static method named `main` that takes an array of `String` obj
 
 In this case/example the `main` method is like the **front door** of your house. When someone wants to enter your house, they come through the front door. Similarly, when you run a Java program, the JVM enters your program through the `main` method.
 
-Another way is to think of the `main` method as the **starting point** of a race. When a race begins, all of the runners start at the same starting line. Similarly, when you run a Java program, the JVM starts executing your program at the `main` method.
+Another way is to think of the `main` method as the **starting point** of a race. When a race begins, all the runners start at the same starting line. Similarly, when you run a Java program, the JVM starts executing your program at the `main` method.
 
 - **Line 5:** `.registers 2`
 
-specifies that the method uses two registers. More informatin on [Day 3 wiki](https://smali.pages.dev/3)
+specifies that the method uses two registers. More information on [Day 3 wiki](https://smali.pages.dev/3)
 
 - **Line 7:** `sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;`
 

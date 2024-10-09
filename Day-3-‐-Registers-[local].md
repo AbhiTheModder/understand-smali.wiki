@@ -80,7 +80,7 @@ Basically, there are two types of registers. First: `local`, Second: `Param(eter
 - sometimes you'll encounter `.locals xx` like line also instead of `.registers xx` (xx used for any number). Well, not much of big issue `.locals` are used to define how many **local numbers**(again v0, v1, v2, ... vN) of registers used by methods, and they're **statically** known.
 - Also note that when there is `.locals` defined, it means an extra number for parameter registers, about which we'll talk next day. So it'll be like this if code has `.locals 1` it'll mean that there should/will be _2 local registers_ and _1 param(eters) registers_ will be allowed in that method.
 
-**Ques.)** How to increase resgister count inside a method safely and identify new usable registers?
+**Ques.)** How to increase register count inside a method safely and identify new usable registers?
 
 **Ans.)** Increase the register count of the method, and use the newly created registers the only gotcha is that the new registers aren't at the end of the register range - they're actually just before the parameter registers. For example, let's take a method that has 5 registers total (.registers 5), 3 of which are parameter registers. So you have v0 and v1 which are non-param registers, and p0-p2 which are the 3 parameter registers, and are aliases for v2-v4. If you need to add an additional 2 registers, you would bump it up to .registers 7. The parameter registers stay at the end of the register range, so p0-p2 are now aliased to v4-v6, and v2 and v3 are the new registers that are safe to use. > Source: [JesusFreke on StackOverflow](https://stackoverflow.com/a/12648626)
 
