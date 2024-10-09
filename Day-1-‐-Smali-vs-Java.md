@@ -39,7 +39,7 @@ Smali is important because it allows developers,reverse engineers and malware an
 
 The DVM converts Smali code into a format that the device's processor can understand through the process known as "dexing".
 
-![ ](nEEK5.png)
+![ ](images/nEEK5.png)
 
 ### Let's take an example and try to understand
 
@@ -47,15 +47,15 @@ Since everybody takes example of \`Hello World!\` in this field, let's go with t
 
 - In Java:
 
-![alt text](image.png)
+![alt text](images/image.png)
 
 - In Smali:
 
-![alt text](image-1.png)
+![alt text](images/image-1.png)
 
 #### Now let's Understand this
 
-![Java Main Method](154001045-aaf56369-fc0f-4157-a18f-3991e90ddc85.png)
+![Java Main Method](images/154001045-aaf56369-fc0f-4157-a18f-3991e90ddc85.png)
 
 - **Line 1:** In Java, you can simply write `` class HelloWorld {`{your code}`} ``  
   However, in **smali** you must add a capital "**L**" before the class name, like `` .class public **L**HelloWorld {`{your code}`} ``.  

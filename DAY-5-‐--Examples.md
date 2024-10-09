@@ -26,7 +26,7 @@ Save the changes, compile your dex file, when you run your app you'll see the mo
 
 Comparisons in smali are a bit more complex than in Java, but they follow a similar pattern. Let's take a look at an example:
 
-![alt text](image-2.png)
+![alt text](images/image-2.png)
 
 In this example, we have **three** comparisons:  
 1\. **`if-eqz`** checks if **`v0`** is equal to zero. If it is, the program jumps to the **`:label_end`** section.  
@@ -46,7 +46,7 @@ Now if you look carefully the above code seems to be checking if **`v0`** is equ
 
 Modifying a method in a smali file involves understanding the method's structure and making the necessary changes. Let's take a look at an example:
 
-![alt text](image-3.png)
+![alt text](images/image-3.png)
 
 In the above code snippet, we have a method called **`getVersion`** that returns a string(Remember our previous days talk(s), through `Ljava/lang/String` we made it clear this method will accept strings inside it even if there were happen to be no code inside `getVersion` method, you can deduce and make your changes using these little informations) representing the version of the app.
 
@@ -55,7 +55,7 @@ Now you don't want that to happen right?
 
 As talked earlier in **[Example 2: Modifying a String](https://github.com/AbhiTheModder/understand-smali/wiki/DAY-5-%E2%80%90--Examples#example-1-modifying-a-string)** section, we can change the version string to a different value:
 
-![alt text](image-4.png)
+![alt text](images/image-4.png)
 
 Save the changes, compile your dex file, and you can now use your app with 2.0.0 version without being prompted for updates.
 
@@ -71,7 +71,7 @@ Adding a new method to a smali file involves defining the method's structure and
 
 Here's how the code for the new method will look like:
 
-![alt text](image-5.png)
+![alt text](images/image-5.png)
 
 In the above code snippet, we've defined a new method called **`getGreeting`** that returns a string greeting. To use this method:
 

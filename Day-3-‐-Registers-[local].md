@@ -34,7 +34,7 @@ Basically, there are two types of registers. First: `local`, Second: `Param(eter
 
   **This is how it looks like at direct method `<init>`:**
 
-  ![annotely_image](361c630c-da7f-49ce-9796-52cd5f0d2942.png)
+  ![annotely_image](images/361c630c-da7f-49ce-9796-52cd5f0d2942.png)
 
   `TL;DR - I'll talk about methods, those other things also but for now focusing on registers`
 
@@ -57,16 +57,16 @@ Basically, there are two types of registers. First: `local`, Second: `Param(eter
   **ME:** Of course in MT you'll not face it, but maybe in some traditional or Apktool you'll face them. Now let me show you reason why MT doesn't do that, Simple reason is that MT automatically does the work for ya bruh. See below
 
   Original code ⇣
-  ![annotely_image](36225df8-a59a-4e09-83b4-5bf45d14f02d.png)
+  ![annotely_image](images/36225df8-a59a-4e09-83b4-5bf45d14f02d.png)
 
   We Modified ⇣
-  ![annotely_image](45978748-214e-4c33-b278-b68213d06956.png)
+  ![annotely_image](images/45978748-214e-4c33-b278-b68213d06956.png)
 
   After compilation and re-opening with MT ⇣
-  ![annotely_image](78b608b1-c94f-46df-b14e-23c81ffb55b1.png)
+  ![annotely_image](images/78b608b1-c94f-46df-b14e-23c81ffb55b1.png)
 
   OR MT Could do this too sometimes:
-  ![annotely_image](71ece454-e50d-49d2-826c-d0f29e8e95e8.png)
+  ![annotely_image](images/71ece454-e50d-49d2-826c-d0f29e8e95e8.png)
 
   Notice that in above image `.registers` line didn't increase registers besides it even modified our original intended `v0` to `p0`, well I'll talk about this also just wait for a while
 

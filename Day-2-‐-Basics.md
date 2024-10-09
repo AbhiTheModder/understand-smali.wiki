@@ -2,7 +2,7 @@
 
 As I mentioned I'll be adding the pictures of any queries users ask me to the next day wiki, so here it is,
 
-![ ](154830448-6394f8d7-09ab-4a99-8583-866478f3eb12.png)
+![ ](images/154830448-6394f8d7-09ab-4a99-8583-866478f3eb12.png)
 
 Let's take an app : I've taken [Benime Whiteboard Video Maker](https://apkpure.com/benime-whiteboard-video-maker/com.benzveen.doodlify) Video and methods credits: [Mr. Craazy](https://t.me/Mr_Craazy)
 
@@ -10,19 +10,19 @@ When you'll download the app from apkpure or any website you'll see it's in an e
 
 Here used AntiSplit:
 
-[![Watch the video](220583032-0e53cc62-10da-45ac-abc7-e4876bdcef2f.png)](https://user-images.githubusercontent.com/85984486/220582158-450e51f9-1523-4232-b243-5270bd3eec35.mp4)
+[![Watch the video](images/220583032-0e53cc62-10da-45ac-abc7-e4876bdcef2f.png)](https://user-images.githubusercontent.com/85984486/220582158-450e51f9-1523-4232-b243-5270bd3eec35.mp4)
 
 ### After converting to apk now we are about start our work 😜:
 
 - GO to the location with MT Manager where the converted apk format is
 - Open the apk and click on any classes.dex then select dex editor plus,Then select all the dex
 
-![ ](161694354-143d6dde-21d0-4adc-9935-212ce2d68d30.png)
-![ ](161694476-2f03cf6a-5432-4686-a482-d64d8a6b62c2.png)
+![ ](images/161694354-143d6dde-21d0-4adc-9935-212ce2d68d30.png)
+![ ](images/161694476-2f03cf6a-5432-4686-a482-d64d8a6b62c2.png)
 
 Now from the search option search for **DoodleMainActivity**
 
-![ ](220585332-7258acab-f6c8-427b-bedd-a403a050d20a.png)
+![ ](images/220585332-7258acab-f6c8-427b-bedd-a403a050d20a.png)
 
 > Now you'll be thinking similar to those tutorials i'm going to skip it and will let it up to you to know how I came to this conclusion to search only **DoodleMainActivity** 😂
 >
@@ -37,18 +37,18 @@ Now from the search option search for **DoodleMainActivity**
 
 - Open the first result which you get and just like in the below image click on `goto` it'll lead you guy's to the **DoodleMainActivity**
 
-![ ](220589905-9766f8d9-7108-4bb4-bdc1-111a5ae79f72.png)
+![ ](images/220589905-9766f8d9-7108-4bb4-bdc1-111a5ae79f72.png)
 
 ## First let's know about **`static field`** in Java:
 
 - I searched on google for its quicker and short understanding and you can see:
 
-![ ](220591408-431e1274-c2f0-41d9-b412-d0d6291d77c3.png) ![ ](220590692-f6e81675-2934-40ee-b120-1dc52387ea50.png)
+![ ](images/220591408-431e1274-c2f0-41d9-b412-d0d6291d77c3.png) ![ ](220590692-f6e81675-2934-40ee-b120-1dc52387ea50.png)
 
 - From these results one thing is clear that it's being used to store some values
 - Now let's see what we get in the **DoodleMainActivity** class:
 
-![ ](220592275-442f677f-c3ed-4520-bffd-894fa39d38c9.png)
+![ ](images/220592275-442f677f-c3ed-4520-bffd-894fa39d38c9.png)
 
 aha 😜 So there is an static field in this class, that means **`R:Z`** is being used to store some value and what does **'`Z`'** represents in smali?(ofcourse boolean) so it only can store two values i.e., either true or false
 
@@ -57,22 +57,22 @@ aha 😜 So there is an static field in this class, that means **`R:Z`** is bein
 
 - Now after analyzing the code we came to conclusion that this field is the valeu where data is stored, you can also see as **`ca-pub-xxx`** etc. codes are used for ads and in-app purchases:
 
-![ ](220594836-ae987741-35e9-426f-b796-50d8acdfb95c.png)
+![ ](images/220594836-ae987741-35e9-426f-b796-50d8acdfb95c.png)
 
 - Now then search for the places inside the class where that static field is called, and we reach here:
 
-![ ](220595225-c085947e-bbcb-404d-b0a3-60d8fe7f1679.png)
+![ ](images/220595225-c085947e-bbcb-404d-b0a3-60d8fe7f1679.png)
 
 - For more understanding of below lines refer to [DAY 03](https://smali.pages.dev/3)
 
 > Now let's understand through line one of **`G(Ljava/lang/Boolean;)V`** we can understand that first it's creating boolean to register p1 to store bool value in it then through **`if-eqz`** checking if value of p1 results 0 (false) or 1 (true) and if the value results in 0 then it'll go to `:cond_13` i.e., line 237 where you can see then it'll make p1 value 0 and use the field bool `R:Z` which we see earlier here... from above image we can also see if it's false it'll skip the result and will not excecute the below codes of if-eqz so as to run then we'll move these codes inside the condition as:
 
-![ ](220597715-97fed673-71e8-43b6-91e4-dedc4a63e897.png) ![ ](220598111-47d4e87c-e2c4-49c9-b3fc-607e45d0a29d.png)
+![ ](images/220597715-97fed673-71e8-43b6-91e4-dedc4a63e897.png) ![ ](220598111-47d4e87c-e2c4-49c9-b3fc-607e45d0a29d.png)
 
 then we'll return the value as return-void because register v0 value is being stored to p1:
 
-![ ](220598987-0187eb4b-eba4-4199-8fbf-a1846a1b78b4.png)
+![ ](images/220598987-0187eb4b-eba4-4199-8fbf-a1846a1b78b4.png)
 
 - Now let's move on and it's similar (as there is also same codes just we need to remove the if-eqz code which I discussed earlier about) to above process so I'll be skipping explanation still if anyone of you doesn't understand below processes then as always I say you're free to ask to me at [@Qbtaumai](https://t.me/QbtaumaiBot) 😉:
 
-![ ](220600212-528ea9f9-dfad-418f-b9f2-56827c16a7f3.png) ![ ](220600242-afafefba-62b6-452c-a585-b15aff8fcba0.png) ![ ](220600251-7866c615-e284-4160-beac-95cf67c074e9.png) ![ ](220601199-fc62e6b6-1033-4a71-a128-2dd6a863c73c.png) ![ ](220601231-67da3aea-1947-4cb1-a8a8-286fe995c74c.png)
+![ ](images/220600212-528ea9f9-dfad-418f-b9f2-56827c16a7f3.png) ![ ](220600242-afafefba-62b6-452c-a585-b15aff8fcba0.png) ![ ](220600251-7866c615-e284-4160-beac-95cf67c074e9.png) ![ ](220601199-fc62e6b6-1033-4a71-a128-2dd6a863c73c.png) ![ ](220601231-67da3aea-1947-4cb1-a8a8-286fe995c74c.png)
