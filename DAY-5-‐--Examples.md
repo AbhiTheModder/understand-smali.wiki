@@ -63,7 +63,7 @@ Save the changes, compile your dex file, and you can now use your app with 2.0.0
 
 Adding a new method to a smali file involves defining the method's structure and implementing its functionality. Let's take a look at an example:
 
-- In this example, we'll add a new method called **`getAppName`** that returns the name of the app.
+- In this example, we'll add a new method called **`getGreeting`** that returns the greeting message "Hello, World!".
 - We'll define the method as **`public static`**, which means it can be called without creating an instance of the class.
 - The method will return a string, so we'll use the **`return-object`** instruction to return the string value and **`Ljava/lang/String`** to specify that the method returns a string.
 - We'll use the **`const-string`** instruction to create a new string object containing the app's name.
