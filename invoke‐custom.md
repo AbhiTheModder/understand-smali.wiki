@@ -1,7 +1,7 @@
 # `invoke-custom`
 
 
-Starting from DEX version 038, the `invoke-custom` instruction was introduced to enable flexible, dynamic invocation of methods. It plays a crucial role in dynamic method handling, particularly useful for lambda expressions and functional programming in Java and allows Dalvik VM to dynamically call methods at runtime by referencing a "call site", which points to specific runtime metadata defining the method to be called. In simple terms, `invoke-custom` makes it possible to execute methods that are not directly known or accessible at compile time but are defined dynamically when the application runs. This dynamic invocation mechanism aligns with Java's `java.lang.invoke` API and provides key support for features like lambda expressions.
+Starting from DEX version 038, the `invoke-custom` instruction was introduced to enable flexible, [dynamic invocation](https://docs.oracle.com/javase/specs/jvms/se10/html/jvms-6.html#jvms-6.5.invokedynamic) of methods. It plays a crucial role in dynamic method handling, particularly useful for lambda expressions and functional programming in Java and allows Dalvik VM to dynamically call methods at runtime by referencing a "call site", which points to specific runtime metadata defining the method to be called. In simple terms, `invoke-custom` makes it possible to execute methods that are not directly known or accessible at compile time but are defined dynamically when the application runs. This dynamic invocation mechanism aligns with Java's `java.lang.invoke` API and provides key support for features like lambda expressions.
 
 ### Instruction Syntax and Structure
 
@@ -83,3 +83,4 @@ This example showcases the following:
 ### References
 - [Dalvik bytecode format | Android Open Source Project](https://source.android.com/docs/core/runtime/dalvik-bytecode)
 - [REAndroid/ARSCLib for code examples](https://github.com/REAndroid/ARSCLib.git)
+- [Stack Answer](https://stackoverflow.com/a/52708946)
