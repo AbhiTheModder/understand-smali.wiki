@@ -24,6 +24,8 @@ cover: understand_smali.png
 @ Registers
 + Day-3-‐-Registers-[local].md
 + Day-4-‐-Registers-[param].md
+@ Arrays
++ Day-7-‐-Arrays.md
 @ Instructions
 + new-instance.md
 + invoke‐custom.md
