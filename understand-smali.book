@@ -18,7 +18,7 @@ cover: understand_smali.png
 ## List of chapters
 ! Disclaimer.md
 @ Smali vs Java
-+ Day-1-‐-Smali-vs-Java.md
++ Day-1-‐-Smali.md
 @ Basics
 + Day-2-‐-Basics.md
 @ Registers
