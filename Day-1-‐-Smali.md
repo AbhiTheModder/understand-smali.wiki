@@ -58,8 +58,8 @@ Since everybody takes example of \`Hello World!\` in this field, let's go with t
 ![Java Main Method](images/154001045-aaf56369-fc0f-4157-a18f-3991e90ddc85.png)
 
 - **Line 1:** In Java, you can simply write `` class HelloWorld {`{your code}`} ``  
-  However, in **smali** you must add a capital "**L**" before the class name, like `` .class public **L**HelloWorld {`{your code}`} ``.  
-  Note that there is **'`.`'** too just before 'class' defining, this is basic syntanx for each method/class/return defining in smali
+  However, in **smali** you must add a capital "**L**" before the class name, like `` .class public **L**HelloWorld {`{your code}`} ``.
+  Note that there is **'`.`'** too just before 'class' defining, this is basic syntanx for each method/class/return defining in smali.
 
 The next line in smali: `[Ljava.lang.Object;` is the name for `Object[].class` and `.super` doing function like calling/storing of it
 
@@ -113,3 +113,116 @@ returns from the `main` method.
 - **Line 13:** `.end method`
 
 marks the end of the method.
+
+### Class Header
+
+Okay, so we looked at a full example. Now, let's zoom in on the very top of a `smali` file. Think of it like the title and introduction of a book – it tells you some important things about what you're about to read! This top part is called the *Class Header*.
+
+Imagine the *Class Header* is like a little information card for the class. It *always* has a couple of important pieces of information, and *sometimes* it has a few extra details.
+
+Here are the important things you'll find in the *Class Header*:
+
+*   `.class`: (Must-have!) We learned this before. It tells you what the class is called (like a name tag!).
+*   `.super`: (Must-have!) We learned this too.  This is like saying "This class is a type of..." It tells you what "parent" class this class comes from (like saying "a dog is a type of animal").
+*   `.source`: (Nice to have, but not always there!) This tells you the name of the original `.java` file that this `smali` code came from. It's like saying "This recipe came from Grandma's cookbook."
+*   `.implements`: (Sometimes there!) This tells you if the class follows specific "rules" or promises to do certain things. Imagine it's like a scout promising to be helpful and kind.
+  - This directive is used to specify that the current class implements one or more interfaces. When a class implements an interface, it must provide concrete implementations for all the methods declared in the interface.
+  Example: In Java, you can write:
+  ```java
+  package com.example;
+
+  class ExampleClass implements MyInterface {
+      // Class implementation
+  }
+  ```
+  In Smali, this would be represented as:
+  ```smali
+  .class public Lcom/example/ExampleClass;
+  .super Ljava/lang/Object;
+  .source "ExampleClass.java"
+
+  .implements Lcom/example/MyInterface;
+  ```
+* `.debug`: (Rare to see!)
+  - This directive is used to enable or disable debugging information for the class. When debugging information is enabled, the Smali code will include additional information that can be useful for debugging purposes. It's practical implementation is hardly seen in the wild.
+
+### Annotations
+
+Annotations in Smali are similar to annotations in Java. They provide metadata about the class, method, or field, such as its visibility or whether it is deprecated.
+
+They are declared using the `.annotation` directive, followed by the annotation's descriptor and any associated elements. The annotation block is terminated by the `.end annotation` directive.
+
+Here are some examples of annotations in Smali:
+
+```smali
+.class public Lcom/example/ExampleClass;
+.super Ljava/lang/Object;
+
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+  value = Lcom/example/OuterClass;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+  accessFlags = 0x0002
+  name = "ExampleClass"
+  outer = Lcom/example/OuterClass;
+.end annotation
+
+# class definition and methods go here
+```
+
+In this example:
+
+* `@Deprecated`: This is a **runtime annotation** (indicated by `runtime`) with the descriptor `Ljava/lang/Deprecated;`. It signifies that the `ExampleClass` is deprecated and should no longer be used.
+* `@EnclosingClass`: This is a **system annotation** (indicated by `system`) with the descriptor `Ldalvik/annotation/EnclosingClass;`. The `value` element specifies that `ExampleClass` is enclosed within the `Lcom/example/OuterClass;`.
+* `@InnerClass`: This is another **system annotation** with the descriptor `Ldalvik/annotation/InnerClass;`. It indicates that `ExampleClass` is an inner class. The annotation includes elements specifying the `accessFlags` (here, `0x0002`, indicating it's a private inner class, you can read more about access flags at https://jakewharton.github.io/dalvik-dx/docs/latest/com/android/dx/rop/code/AccessFlags.html), the `name` of the inner class ("ExampleClass"), and the `outer` class (`Lcom/example/OuterClass;`).
+
+```java
+public static final Parcelable.Creator<j> CREATOR = new i(0);
+```
+
+The equivalent Smali code with an annotation for the field's generic signature would look like:
+
+```smali
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+
+  .annotation system Ldalvik/annotation/Signature;
+    value = {
+      "Landroid/os/Parcelable$Creator<",
+      "LC1/j;",
+      ">;"
+    }
+  .end annotation
+
+.end field
+```
+
+Here, the `@Signature` annotation (`Ldalvik/annotation/Signature;`) specifies that the `CREATOR` field is a `Parcelable.Creator` parameterized with the type `C1/j`. This preserves the generic type information from the original Java code.
+
+A special annotation, `@Signature` (`Ldalvik/annotation/Signature;`), is used to mark classes or fields that involve generic types. When applied, it defines the generic signature, including any type parameters.
+
+For instance, for a generic interface:
+
+```smali
+.class public interface abstract Lcom/example/ExampleClass;
+.super Ljava/lang/Object;
+
+.annotation system Ldalvik/annotation/Signature;
+  value = {
+    "<T:",
+    "Ljava/lang/Object;>;",
+    "Ljava/lang/Object;"
+  }
+.end annotation
+```
+
+This Smali code defines a generic interface `ExampleClass` with a type parameter `T`, which, when translated to Java, would resemble:
+
+```java
+public interface ExampleClass<T> {
+  // ...
+}
+```
