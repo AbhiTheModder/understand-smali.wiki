@@ -114,7 +114,7 @@ returns from the `main` method.
 
 marks the end of the method.
 
-### Class Header
+## Class Header
 
 Okay, so we looked at a full example. Now, let's zoom in on the very top of a `smali` file. Think of it like the title and introduction of a book – it tells you some important things about what you're about to read! This top part is called the *Class Header*.
 
@@ -146,7 +146,7 @@ Here are the important things you'll find in the *Class Header*:
 * `.debug`: (Rare to see!)
   - This directive is used to enable or disable debugging information for the class. When debugging information is enabled, the Smali code will include additional information that can be useful for debugging purposes. It's practical implementation is hardly seen in the wild.
 
-### Annotations
+## Annotations
 
 Annotations in Smali are similar to annotations in Java. They provide metadata about the class, method, or field, such as its visibility or whether it is deprecated.
 
@@ -208,7 +208,7 @@ Here, the `@Signature` annotation (`Ldalvik/annotation/Signature;`) specifies th
 - `runtime`: This annotation is visible to the Java code at runtime and can be accessed using reflection.
 - `build`: This annotation is used during the build process and is not visible at runtime.
 
-### Fields
+## Fields
 
 Fields in Smali are defined using the `.field` directive within a class. Each field has a name, type, access modifiers and optionally an initial value. The syntax for defining a field is as follows:
 
@@ -245,7 +245,7 @@ Access modifiers in Smali are used to control the visibility and accessibility o
 - `abstract`: The method is abstract and must be implemented by subclasses.
 - `native`: The method is implemented in native code (e.g., C/C++).
 
-### Methods
+## Methods
 
 Methods in Smali are defined using the `.method` directive. The syntax for defining a method is as follows:
 ```smali
@@ -274,7 +274,7 @@ In this example, `myMethod` is a public static method that takes an integer para
 
 
 
-### Type Descriptors
+## Type Descriptors
 Type descriptors in Smali are used to represent the types of fields, method parameters and return values. They are similar to Java type descriptors but have a specific syntax. Here are some common type descriptors:
 | Descriptor       | Type                    | Value Example (human-readable)                                               | Size in Bytes |
 | ---------------- | ----------------------- | ---------------------------------------------------------------------------- | ------------- |
