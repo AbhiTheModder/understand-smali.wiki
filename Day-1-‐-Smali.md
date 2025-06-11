@@ -202,31 +202,6 @@ The equivalent Smali code with an annotation for the field's generic signature w
 
 Here, the `@Signature` annotation (`Ldalvik/annotation/Signature;`) specifies that the `CREATOR` field is a `Parcelable.Creator` parameterized with the type `C1/j`. This preserves the generic type information from the original Java code.
 
-A special annotation, `@Signature` (`Ldalvik/annotation/Signature;`), is used to mark classes or fields that involve generic types. When applied, it defines the generic signature, including any type parameters.
-
-For instance, for a generic interface:
-
-```smali
-.class public interface abstract Lcom/example/ExampleClass;
-.super Ljava/lang/Object;
-
-.annotation system Ldalvik/annotation/Signature;
-  value = {
-    "<T:",
-    "Ljava/lang/Object;>;",
-    "Ljava/lang/Object;"
-  }
-.end annotation
-```
-
-This Smali code defines a generic interface `ExampleClass` with a type parameter `T`, which, when translated to Java, would resemble:
-
-```java
-public interface ExampleClass<T> {
-  // ...
-}
-```
-
 **Annotation visibility:**
 
 - `system`: This annotation is visible to the virtual machine but not to the Java code.
